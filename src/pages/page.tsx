@@ -124,7 +124,7 @@ export default function HomePage() {
 
             <div className="relative">
               <img 
-                src="/DSC-39.jpg"
+                src="/044.JPG"
                 alt="職務経歴書添削サービス"
                 className="w-full h-auto rounded-2xl shadow-2xl object-cover"
               />
