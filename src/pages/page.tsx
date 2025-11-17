@@ -76,39 +76,39 @@ export default function HomePage() {
       </header>
 
       {/* Hero Section */}
-      <section className="pt-24 pb-20 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+      <section className="pt-24 pb-20 bg-gradient-to-br bg-indigo-700">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-7">
+          <div className="grid lg:grid-cols-2 gap-y-0.5 items-center">
             <div className="space-y-8">
               <div className="space-y-4">
-                <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight">
-                  職務経歴書が変われば、<br />
-                  <span className="text-indigo-600">面談・契約決定率が変わる。</span>
+                <h1 className="text-4xl md:text-4xl lg:text-6xl text-left font-extrabold text-white leading-loose">
+                  職務経歴書が変われば、<p>
+                    成約率が変わる。</p>
                 </h1>
-                <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
-                  多忙な営業チームに代わり、弊社独自のAI技術およびIT業界に精通したコンサルタントが職務経歴書を最短即日でブラッシュアップ。面談率・契約決定率の向上をサポートします。
+                <p className="text-lg md:text-xl text-gray-300 font-bold leading-loose">
+                  多忙な営業チームに代わり、弊社独自のAI技術およびIT業界に精通したコンサルタントが職務経歴書を最短即日でブラッシュアップ。<p></p>面談率・契約決定率の向上をサポートします。
                 </p>
               </div>
               
-              <div className="flex flex-wrap gap-4">
+              <div className="flex gap-4">
                 <div className="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm">
                   <i className="ri-building-line text-indigo-600 w-5 h-5 flex items-center justify-center"></i>
-                  <span className="text-sm font-medium text-gray-700">300社以上のIT企業支援実績</span>
+                  <span className="text-xs font-medium text-gray-700">300社以上のIT企業支援実績</span>
                 </div>
                 <div className="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm">
                   <i className="ri-time-line text-indigo-600 w-5 h-5 flex items-center justify-center"></i>
-                  <span className="text-sm font-medium text-gray-700">最短当日納品対応</span>
+                  <span className="text-xs font-medium text-gray-700">最短当日納品対応</span>
                 </div>
                 <div className="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm">
                   <i className="ri-line-chart-line text-indigo-600 w-5 h-5 flex items-center justify-center"></i>
-                  <span className="text-sm font-medium text-gray-700">面談依頼率が2倍増加</span>
+                  <span className="text-xs font-medium text-gray-700">面談依頼率が2倍増加</span>
                 </div>
               </div>
 
               <div className="space-y-3">
                 <button 
                   onClick={() => scrollToSection('contact')}
-                  className="w-full sm:w-auto bg-indigo-600 text-white px-8 py-4 rounded-lg hover:bg-indigo-700 transition-all shadow-lg hover:shadow-xl font-medium text-lg whitespace-nowrap cursor-pointer"
+                  className="w-full sm:w-auto bg-indigo-600 text-white px-8 py-4 rounded-lg hover:bg-indigo-700 transition-all shadow-lg hover:shadow-xl font-medium text-lg whitespace-nowrap cursor-pointer border-2 border-white"
                 >
                   <i className="ri-download-line mr-2"></i>
                   詳しい料金・機能がわかる資料ダウンロード【無料】
@@ -124,9 +124,9 @@ export default function HomePage() {
 
             <div className="relative">
               <img 
-                src="/044.JPG"
+                src="top.png"
                 alt="職務経歴書添削サービス"
-                className="w-full h-auto rounded-2xl shadow-2xl object-cover"
+                className="w-3000 h-full"
               />
             </div>
           </div>
